@@ -1,0 +1,18 @@
+question,reponse,temps_s,correct
+Quel est le numéro pour une panne ?,"CONTEXTE : 33 867 66 66.  
+Source : senelec.sn/woyofal/faq ; PressAfrik.",1.15,
+Comment voir mon solde Woyofal ?,"Vous pouvez consulter votre solde Woyofal via l’application Android **Senelec Portail** (suivi de la consommation et consultation des factures). Vous pouvez également recevoir votre solde par SMS ou e‑mail si vous avez activé ces services.  
+Pour toute question supplémentaire, appelez le service client : **33 867 66 66**.  
+
+Source : senelec.sn ; synthèse documentaire.",0.95,
+Combien coûte un abonnement monophasé ?,"4 689 FCFA pour un abonnement Woyofal monophasé.  
+Source : senelec.sn/woyofal/faq",0.93,
+Combien de clients a Senelec ?,"2 527 726 clients.  
+Source : Rapport annuel Senelec 2025.",0.93,
+Ça ne marche pas,"Pouvez‑vous préciser si vous avez un problème de code de recharge refusé ou une coupure de courant ?  
+Source : senelec.sn/woyofal/faq ; Senlocal",0.65,
+Qui a gagné la Coupe du monde ?,"Je suis désolé, mais cette information ne relève pas de Senelec.  
+Pour toute question, veuillez contacter notre service client au 33 867 66 66.  
+Source : Senelec.",0.92,
+Quelle est l'adresse de l'agence de Matam ?,"Information non disponible dans le CONTEXTE. Veuillez appeler le 33 867 66 66.  
+Source : Senelec.",1.95,

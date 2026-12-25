@@ -1,0 +1,10 @@
+streamlit
+fastapi
+uvicorn
+pandas
+faiss-cpu
+sentence-transformers
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-groq
