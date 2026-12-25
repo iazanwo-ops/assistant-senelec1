@@ -1,0 +1,250 @@
+# Base de connaissances Senelec pour assistant client
+
+Mention [À CONFIRMER] : information contradictoire, ancienne ou issue d'une source non officielle. L'assistant ne doit pas la présenter comme certaine.
+
+## Présentation de Senelec
+Senelec est la Société nationale d'électricité du Sénégal. Elle a été créée par la loi 83-72 du 5 juillet 1983, par fusion d'Électricité du Sénégal (EDS) et de la société sénégalaise de distribution. Elle produit, transporte, distribue et vend l'électricité.
+Source : loi 83-72 (document tiers, à recouper avec senelec.sn)
+
+## Direction, organisation et effectif
+Fin 2025, le Directeur Général est Papa (Pape) Toby Gaye, ancien secrétaire général, nommé en remplacement de Papa Demba Biteye. Senelec compte 3 478 agents (2 667 hommes, 811 femmes).
+L'entreprise compte sept délégations régionales, coordonnées par le Directeur des régions : Dakar 1, Dakar 2, Dakar 3, Sud (DRS), Centre Est (DRCE), Nord (DRN) et Centre Ouest (DRCO).
+Source : Rapport annuel Senelec 2025 (effectif, DG) ; synthèse documentaire, source primaire non précisée (organisation, succession)
+
+## Cadre réglementaire
+Senelec est supervisée par la Commission de régulation du secteur de l'énergie (CRSE), selon le Code de l'électricité (loi 2021-31 du 9 juillet 2021) et la loi 2021-32. En 2026, la séparation en filiales (production, transport, distribution-vente) n'a pas abouti. Depuis l'expiration de la concession le 31 mars 2024, Senelec opère sous autorisations ministérielles annuelles prises sur avis de la CRSE. L'avis de mars 2025 courait jusqu'au 31 mars 2026 ; selon Le Quotidien (septembre 2026), aucun nouvel avis n'était alors publié sur le site de la CRSE [À CONFIRMER]. Pour le client, l'agence reste le guichet habituel.
+Source : lois 2021-31 et 2021-32 ; Le Quotidien
+
+## Contacts et canaux officiels
+Siège : 28 rue Vincens, BP 93, Dakar.
+Service clientèle, pannes et urgences : 33 867 66 66 (24h/24).
+Second numéro de dépannage : 30 100 66 66 [À CONFIRMER].
+Standard et assistance Woyofal : +221 33 839 30 30.
+E-mail : contact@senelec.sn. Site : www.senelec.sn
+Réseaux sociaux : Senelec l'Officiel (Facebook, X, LinkedIn, Instagram).
+Application mobile : Senelec Portail (Android), pour suivre la consommation et consulter les factures.
+Outils : simulateur Woyofal, Push SMS, Push Mailing.
+Agences : aucune liste officielle consolidée des adresses et numéros n'est publiée. Orienter le client vers son agence de rattachement (celle dont dépend son quartier).
+Source : senelec.sn et Rapport annuel 2025 ; synthèse documentaire (30 100 66 66, 24h/24, application, outils)
+
+## Zones rurales
+Certaines localités relèvent d'un concessionnaire d'électrification rurale (par exemple COMASEL SA ou ERA) et non directement de Senelec. Demander la localité du client en zone rurale. Les grilles ont été harmonisées au 1er janvier 2026.
+Source : synthèse documentaire, source primaire non précisée
+
+## Tarifs basse tension depuis le 1er janvier 2026
+Prix hors taxes en FCFA par kWh. Décision CRSE n° 2025-140 du 26 décembre 2025.
+
+DPP (Domestique Petite Puissance)
+- Tranche 1, 0 à 150 kWh : 82,00
+- Tranche 2, 151 à 250 kWh : 136,49
+- Tranche 3, plus de 250 kWh : 159,36 en postpayé, 136,49 en Woyofal
+
+DMP (Domestique Moyenne Puissance)
+- Tranche 1, 0 à 50 kWh : 111,23
+- Tranche 2, 51 à 300 kWh : 143,54
+- Tranche 3, plus de 300 kWh : 158,46 en postpayé, 143,54 en Woyofal
+
+PPP (Professionnel Petite Puissance)
+- Tranche 1, 0 à 50 kWh : 147,43
+- Tranche 2, 51 à 500 kWh : 189,84
+- Tranche 3, plus de 500 kWh : 208,63 en postpayé, 189,84 en Woyofal
+
+PMP (Professionnel Moyenne Puissance)
+- Tranche 1, 0 à 100 kWh : 165,01
+- Tranche 2, 101 à 500 kWh : 191,01
+- Tranche 3, plus de 500 kWh : 210,81 en postpayé, 191,01 en Woyofal
+
+Baisse de janvier 2026 : la tranche 1 DPP est passée de 91,17 à 82,00 et la tranche 1 PPP de 163,80 à 147,43. Ne plus citer les anciens prix comme actuels.
+Source : Décision CRSE n° 2025-140. Vérifier les révisions sur crse.sn
+
+## Calcul des tranches
+Woyofal : les tranches se comptent par mois calendaire, en cumulant les achats depuis le 1er du mois. La tranche 3 est facturée au prix de la tranche 2 (depuis le 1er décembre 2023).
+Postpayé : les tranches couvrent la période de facturation (60 jours maximum). Seuils au prorata : seuil x nombre de jours entre deux relevés / 60.
+La tranche sociale DPP (0 à 150 kWh) concernerait environ 1 159 146 clients, soit 61 % des clients résidentiels [À CONFIRMER].
+Source : SenPages ; décision CRSE n° 2025-140
+
+## Tarifs grande puissance, moyenne et haute tension
+Heures de pointe : de 19h à 23h. Hors pointe : de 23h à 19h.
+Format : hors pointe / pointe en FCFA par kWh ; prime fixe mensuelle en FCFA par kW souscrit.
+- BT Domestique Grande Puissance (DGP) : 118,37 / 170,53 ; prime 956,13
+- BT Professionnel Grande Puissance (PGP) : 140,74 / 232,23 ; prime 2 868,39
+- MT Courte Utilisation (TCU) : 155,50 / 248,28 ; prime 961,76
+- MT Tarif Général (TG) : 111,91 / 184,65 ; prime 4 093,60
+- MT Longue Utilisation (TLU) : 91,93 / 151,72 ; prime 9 880,54
+- MT Concessionnaires d'électrification rurale : 119,86, tarif unique
+- HT Tarif Général : 71,43 / 108,52 ; prime 10 028,90
+- HT Tarif Secours : 95,12 / 144,49 ; prime 4 458,61
+En MT et HT, un mauvais facteur de puissance (cos phi) ou une puissance souscrite mal calibrée peut entraîner des surcoûts.
+Source : synthèse documentaire de la grille 2026 (à recouper avec la décision CRSE n° 2025-140)
+
+## Taxes, redevances et retenues
+- Redevance d'électrification rurale : 0,7 FCFA/kWh, déjà incluse dans les tarifs HT domestiques et professionnels sans prime fixe.
+- Taxe communale (TCO) : calculée sur le montant HT. Un simulateur non officiel (sama-woyofall.online) applique 2,5 % [À CONFIRMER].
+- Redevance fixe ou d'entretien du compteur : au prorata de la période en postpayé. En prépaiement, 429 FCFA par mois figure dans les grilles des concessionnaires ruraux et sur des simulateurs en ligne [À CONFIRMER pour Senelec].
+- TVA 18 %, domestiques (DPP, DMP) : tranches 1 et 2 exonérées. Base taxable = montant tranche 3 x (1 + taux TCO) + redevance.
+- TVA 18 %, professionnels (PPP, PMP) : sur toute la consommation HT, plus TCO et redevance.
+- Paiement en espèces : taxe de 1 % rapportée fin janvier 2026 [À CONFIRMER].
+Source : note de tarification Senelec, édition 2017 (TVA) ; Sika Finance (espèces) ; synthèse documentaire
+
+## Pourquoi un même montant donne moins de kWh
+Trois causes possibles : passage cumulé de la tranche 1 à la tranche 2 dans le mois ; prélèvement de la redevance mensuelle et des taxes ; retenue d'arriérés ou de dettes rattachés au compteur.
+Source : synthèse documentaire
+
+## Acheter du crédit Woyofal
+Woyofal est le compteur à prépaiement de Senelec. Le crédit s'achète dans les agences Senelec, les boutiques Woyofal agréées et chez les partenaires électroniques : Wave, Orange Money, Yas, Kpay, InTouch, Kash Kash, Wizall, Bimao, Diotali, Niirpay.
+Chaque achat donne un code de 20 chiffres lié au numéro de 11 chiffres du compteur (norme STS). Un code généré pour un autre numéro est inutilisable : relire le numéro avant de valider.
+Wave et Orange Money concentreraient environ 87 % des recharges.
+Source : senelec.sn/woyofal/faq ; CRSE citée par SenPages (part de marché)
+
+## Paiement par Wave et Orange Money
+Wave : rubrique Senelec, avec le numéro de police pour une facture ou le numéro de compteur pour Woyofal, présenté comme sans frais.
+Orange Money : application Maxit ou #144#. Pour une facture postpayée : format numéro_de_police-MMAA et frais de 1 %. Pour Woyofal : de 1 000 à 1 500 000 FCFA.
+Frais et plafonds à vérifier à l'écran avant validation [À CONFIRMER].
+Source : synthèse documentaire ; guide repris par Senlocal (Orange Money)
+
+## Recharger un compteur Woyofal
+1. Brancher le clavier sur la prise la plus proche du compteur et le laisser branché en permanence.
+2. Attendre environ 2 minutes les messages CONNECT puis SUCCES.
+3. Taper 804 puis Entrée (touche sous le 9) pour afficher le numéro du compteur (11 chiffres) et le comparer au ticket.
+4. Saisir le code de recharge de 20 chiffres puis Entrée.
+5. SUCCES ou ACCEPTE confirme la recharge ; ECHEC ou FAILED signale un échec.
+Nouveau compteur : un guide signale trois codes à saisir dans leur ordre de réception [À CONFIRMER].
+En cas d'échec : vérifier la liaison clavier-compteur et le numéro sur le reçu, puis appeler le 33 867 66 66.
+Source : senelec.sn/woyofal/faq ; guide repris par Senlocal (nouveau compteur)
+
+## Codes courts Woyofal
+Selon la FAQ officielle Senelec :
+- 801 : solde de crédit
+- 804 : numéro de série du compteur
+
+Selon PressAfrik, citant Senelec [À CONFIRMER] :
+- 800 : crédit restant
+- 801 : numéro du compteur
+- 804 : puissance instantanée
+- 808 : découvert
+- 811 : crédit d'urgence à 0
+- 812 : couper l'alarme
+- 813 : consommation en veille
+- 814 : consommation du mois en cours
+- 815 : date de la dernière recharge
+- 816 : heure de la dernière recharge
+- 817 : montant de la dernière recharge
+- 820 : consommation du mois précédent
+- 830 : code de la dernière recharge
+
+Les sources se contredisent sur 801 et 804. Pour le numéro du compteur, essayer 804 (ou 801 selon le modèle) et vérifier que l'affichage comporte 11 chiffres avant tout paiement.
+Source : senelec.sn/woyofal/faq ; PressAfrik
+
+## Crédit faible et épuisement rapide
+Une alarme sonore signale un crédit faible (5 kWh ou moins) : recharger rapidement. Un épuisement rapide peut venir d'appareils énergivores, d'une installation intérieure non conforme ou d'usages peu économes.
+Source : senelec.sn/woyofal/faq
+
+## Pannes, coupures et sécurité
+1. Vérifier le disjoncteur.
+2. Demander aux voisins s'ils ont du courant.
+3. Si la coupure persiste, appeler le 33 867 66 66, même avec du crédit Woyofal disponible.
+Ne jamais ouvrir, réparer ou déplacer soi-même le compteur ou le clavier. L'installation intérieure doit être conforme aux normes.
+Les codes d'erreur avancés (Tamper, TID) ne sont pas documentés publiquement : transmettre tout message inconnu au service client.
+Source : senelec.sn/woyofal/faq ; synthèse documentaire (codes d'erreur)
+
+## Rumeurs, faux agents et coupures
+Les avis de coupure programmée doivent être vérifiés sur les canaux officiels Senelec. Des fausses annonces de coupures et des arnaques par de faux agents ont été signalées. En cas de tentative d'extorsion ou d'intervention non autorisée, alerter le service client.
+En 2025-2026, des coupures et délestages ont été liés à des contraintes de production et à des incidents réseau (dont un incendie près du poste de Hann).
+Source : actualité 2025-2026, synthèse documentaire
+
+## Attestation de conformité COSSUEL
+COSSUEL : Comité sénégalais pour la sécurité des usagers de l'électricité (décret 2017-1333 du 8 juin 2017). L'attestation est obligatoire avant la mise sous tension d'une installation neuve ou rénovée. Elle est valable un an.
+Visite d'un logement, en présence de l'électricien, sur six points : coupure générale accessible ; protection contre les contacts indirects ; protection contre les surintensités ; volumes de sécurité et liaison équipotentielle dans les pièces d'eau ; protection contre les contacts directs ; protection mécanique et qualité de mise en œuvre.
+Dossier : titre de propriété ou contrat de location (plus NINEA pour une agence immobilière), pièces d'identité du propriétaire ou bailleur et de l'électricien (ou passeport, titre de séjour, carte consulaire).
+Tarifs : visite de 10 000 à 100 000 FCFA selon la puissance ; contre-visite de 8 000 à 80 000 FCFA.
+Contact : 42 rue Wagane Diouf, Dakar ; +221 33 924 85 01 ; cossuel@cossuel.sn ; cossuel.sn/client. Guichets dans les espaces Sénégal Services de Colobane, Rufisque, Thiès et Mbour.
+Source : barèmes du site COSSUEL, relayés par Senlocal
+
+## Abonnement basse tension
+Se rendre à son agence de rattachement avec :
+- le formulaire d'abonnement, rempli sur place ;
+- une copie de la pièce d'identité (CNI pour les Sénégalais et résidents UEMOA, carte ou permis de séjour pour les autres étrangers) ;
+- le titre d'occupation (propriété, bail ou autorisation) ;
+- l'attestation COSSUEL si l'installation est neuve ou rénovée ;
+- le registre de commerce ou l'autorisation d'exercer pour une entreprise.
+
+Frais affichés (FAQ sans date, à confirmer au guichet) :
+- Woyofal monophasé : 4 689 FCFA
+- Woyofal triphasé : 5 950 FCFA (un autre extrait indique 7 329 FCFA) [À CONFIRMER]
+- Postpayé : à partir de 18 460 FCFA selon l'usage
+Source : senelec.sn/woyofal/faq ; synthèse documentaire (pièces complémentaires, 7 329 FCFA)
+
+## Passage du postpayé à Woyofal
+[À CONFIRMER] PressAfrik indique que la reconversion est totalement gratuite. La FAQ officielle mentionnerait des frais d'abonnement à partir de 18 460 FCFA. Ne pas annoncer de tarif : faire confirmer à l'agence.
+Source : PressAfrik ; FAQ Senelec
+
+## Résiliation et déménagement
+Présenter la pièce d'identité et le contrat d'abonnement. Le compteur peut rester sur place pour l'occupant suivant ou être déposé par Senelec. Régler la facture définitive. En postpayé, la caution peut être remboursée en partie : si la dernière facture est inférieure à la caution.
+En cas de déménagement : résilier, puis souscrire un nouvel abonnement avec pièce d'identité et titre d'occupation. Le client ne doit jamais déplacer lui-même le compteur.
+Source : senelec.sn/woyofal/faq
+
+## Extension, mutation et augmentation de puissance
+Les barèmes et délais (extension de ligne, changement de titulaire, augmentation de puissance) ne figurent pas dans les sources disponibles. Orienter vers l'agence de rattachement pour un devis.
+Source : synthèse documentaire
+
+## Réclamations auprès de Senelec
+Canaux : agence, courrier, 33 867 66 66, contact@senelec.sn, réseaux sociaux officiels. La synthèse ne signale pas de portail de contestation en ligne.
+Avant de réclamer : relever et photographier l'index ; comparer 3 ou 4 factures ; éteindre tous les appareils et vérifier si le compteur tourne encore (fuite ou branchement parasite) ; lister les nouveaux appareils énergivores.
+Au dépôt : apporter le numéro de police, les factures ou reçus et l'index du jour. Garder la date, une copie du courrier et le nom de l'agent.
+Paiement : la contestation ne suspend pas le paiement, sauf si elle est déposée au moins 10 jours avant l'échéance [À CONFIRMER]. En cas de difficulté, demander un moratoire par écrit.
+Source : senelec.sn/woyofal/faq (canaux) ; synthèse documentaire (procédure)
+
+## Vérification du compteur
+Le laboratoire compteurs de Senelec teste l'appareil sur banc d'essai portatif, avec un délai réglementaire de 10 jours. S'il n'est pas conforme, il est remplacé sous 10 jours et les frais de vérification sont remboursés en espèces à l'agence. Un second avis peut être demandé à la Division de la Métrologie du ministère du Commerce.
+Source : synthèse documentaire, source primaire non précisée [À CONFIRMER]
+
+## Recours auprès de la CRSE
+Conditions : avoir d'abord saisi Senelec et attendu 4 semaines sans réponse satisfaisante.
+Dossier : factures, preuve de la réclamation, description du litige.
+Envoi : formulaire sur crse.sn (Consommateurs > Réclamation), reclamation@crse.sn, ou courrier à CRSE, Immeuble Bidaness Building, VDN, Mermoz, BP 11701 Dakar. Téléphone : +221 33 849 04 59.
+Les services du commerce et les associations de consommateurs conventionnés peuvent accompagner le client.
+Source : CRSE, via la synthèse documentaire
+
+## Enquête CRSE sur le comptage et la facturation
+Période janvier 2023 à juillet 2024 (restituée en avril et novembre 2025) :
+- plus de 115 réclamations par jour ;
+- 15 % liées à un compteur défectueux non repéré ;
+- 40 % des réclamations sans traitement ;
+- 69 % des réclamants insatisfaits de la réponse ;
+- intervention en 7 jours en moyenne (norme : 10 jours), 12 % au-delà de 10 jours.
+La grille est en général correctement appliquée : une hausse brutale vient le plus souvent de la consommation, d'une erreur de relevé ou d'un compteur défectueux. Deux modèles ont été cités comme plus souvent concernés (Hexing monophasé CG, Kaifa intelligent monophasé) ; cela ne prouve rien pour un client donné.
+Source : enquête CRSE, relayée par Senecheck et SenPages
+
+## Clients et ventes en 2025
+2 527 726 clients : 2 523 846 en basse tension, 3 865 en moyenne tension, 15 en haute tension. Ventes d'énergie : 6 218,13 GWh.
+Woyofal : 1 889 696 clients, soit 74,8 % (article de blog) [À CONFIRMER].
+En janvier 2026, Senelec évoquait plus de 2,6 millions de clients (Dakaractu).
+Source : Rapport annuel Senelec 2025 ; sources indiquées ci-dessus
+
+## Production et parc en 2025
+Puissance installée : 2 289,52 MW (thermique 74,74 %, solaire 12,77 %, éolien 6,93 %, hydraulique 5,56 %). Énergie totale : 7 486,33 GWh, dont 24,03 % produits par Senelec et 75,97 % achetés. Pointe maximale : 1 261 MW le 4 novembre 2025.
+Source : Rapport annuel Senelec 2025
+
+## Réseau et qualité de service en 2025
+Transport : 1 677,5 km de lignes 90 et 225 kV. Distribution : 12 401 postes HTA/BT, 21 505 km de lignes HTA et 25 208 km de lignes BT. Rendement brut : 83,06 %. Délestages : 92 contre 312 en 2024.
+Source : Rapport annuel Senelec 2025
+
+## Finances 2025
+Chiffre d'affaires hors taxes : 981,60 milliards FCFA. Résultat net : 36,13 milliards FCFA. Capital social : 175,24 milliards FCFA. Prix moyen du kWh : 126,10 FCFA (ce n'est pas le tarif facturé à un client donné).
+Source : Rapport annuel Senelec 2025
+
+## Consignes pour l'assistant : règles générales
+- Dater toute information tarifaire : grille CRSE n° 2025-140, applicable depuis le 1er janvier 2026.
+- Ne jamais promettre un remboursement ou un moratoire, ni affirmer qu'un compteur est défectueux avant contrôle technique.
+- Dès qu'une anomalie matérielle est évoquée, rappeler de ne pas ouvrir, manipuler ou déplacer le compteur ou le clavier.
+- Pour une information [À CONFIRMER], le dire au client et l'orienter vers l'agence ou le 33 867 66 66.
+- En cas de danger électrique, faire appeler immédiatement le 33 867 66 66.
+
+## Consignes pour l'assistant : intentions prioritaires
+1. Tarif ou simulation. Demander : catégorie, Woyofal ou postpayé, montant déjà acheté dans le mois. Transférer à l'agence : profil MT/HT ou retenue inexpliquée.
+2. Recharge ou paiement échoué. Demander : opérateur, numéro de 11 chiffres, message affiché. Transférer : code rejeté, débit sans code reçu, erreur inconnue.
+3. Panne ou coupure. Demander : quartier, état du disjoncteur, situation des voisins. Transférer : coupure persistante ou danger.
+4. Facture élevée ou doute sur le compteur. Demander : montant, index, historique, nouveaux appareils. Transférer : refus ou silence de plus de 4 semaines (dossier CRSE).
+5. Abonnement et COSSUEL. Demander : propriétaire, locataire ou entreprise ; installation neuve ou existante. Transférer : extension, MT/HT, devis.
+6. Déménagement ou résiliation. Demander : mode de paiement, maintien ou dépose du compteur. Transférer : arriérés ou mutation.
+7. Rumeur ou agent suspect. Demander : message reçu ou situation. Transférer : extorsion ou intervention non autorisée.
